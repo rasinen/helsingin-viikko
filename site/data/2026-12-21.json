@@ -1,0 +1,153 @@
+{
+  "week": {
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "label": "21.12.–27.12."
+  },
+  "generated_at": "2026-12-20T21:45:36.698643+02:00",
+  "warnings": [
+    "Tapahtumia ei saatu: HTTP Error 504: Gateway Time-out"
+  ],
+  "weather": {
+    "source": "open-meteo",
+    "source_label": "Open-Meteo",
+    "days": [
+      {
+        "date": "2026-12-21",
+        "weekday": "ma",
+        "temp_max": 5,
+        "temp_min": 4,
+        "precip_prob": 100,
+        "precip_mm": 4.7,
+        "wind": 8.5,
+        "description": "Heikkoa sadetta"
+      },
+      {
+        "date": "2026-12-22",
+        "weekday": "ti",
+        "temp_max": 6,
+        "temp_min": 4,
+        "precip_prob": 34,
+        "precip_mm": 0.5,
+        "wind": 10.1,
+        "description": "Heikkoa tihkua"
+      },
+      {
+        "date": "2026-12-23",
+        "weekday": "ke",
+        "temp_max": 4,
+        "temp_min": 2,
+        "precip_prob": 58,
+        "precip_mm": 5.1,
+        "wind": 3.9,
+        "description": "Tihkua"
+      },
+      {
+        "date": "2026-12-24",
+        "weekday": "to",
+        "temp_max": 2,
+        "temp_min": 0,
+        "precip_prob": 54,
+        "precip_mm": 0.7,
+        "wind": 2.6,
+        "description": "Heikkoa tihkua"
+      },
+      {
+        "date": "2026-12-25",
+        "weekday": "pe",
+        "temp_max": 4,
+        "temp_min": 0,
+        "precip_prob": 37,
+        "precip_mm": 0.9,
+        "wind": 8.0,
+        "description": "Heikkoa tihkua"
+      },
+      {
+        "date": "2026-12-26",
+        "weekday": "la",
+        "temp_max": 6,
+        "temp_min": 3,
+        "precip_prob": 60,
+        "precip_mm": 12.0,
+        "wind": 9.3,
+        "description": "Tiheää tihkua"
+      },
+      {
+        "date": "2026-12-27",
+        "weekday": "su",
+        "temp_max": 6,
+        "temp_min": 3,
+        "precip_prob": 60,
+        "precip_mm": 3.0,
+        "wind": 7.4,
+        "description": "Heikkoa tihkua"
+      }
+    ],
+    "summary": "Päivisin noin 2–6 astetta, öisin 0–4. Sateen mahdollisuus on suurin maanantaina (100 %). Tuuli yltyy korkeimmillaan noin 10 metriin sekunnissa."
+  },
+  "events": [],
+  "days": [
+    {
+      "date": "2026-12-21",
+      "title": "Maanantai 21.12.",
+      "weather_line": "Heikkoa sadetta · 5° / 4° · sade 100 % · tuuli 8.5 m/s",
+      "event_ids": []
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Tiistai 22.12.",
+      "weather_line": "Heikkoa tihkua · 6° / 4° · sade 34 % · tuuli 10.1 m/s",
+      "event_ids": []
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Keskiviikko 23.12.",
+      "weather_line": "Tihkua · 4° / 2° · sade 58 % · tuuli 3.9 m/s",
+      "event_ids": []
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Torstai 24.12.",
+      "weather_line": "Heikkoa tihkua · 2° / 0° · sade 54 % · tuuli 2.6 m/s",
+      "event_ids": []
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Perjantai 25.12.",
+      "weather_line": "Heikkoa tihkua · 4° / 0° · sade 37 % · tuuli 8 m/s",
+      "event_ids": []
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Lauantai 26.12.",
+      "weather_line": "Tiheää tihkua · 6° / 3° · sade 60 % · tuuli 9.3 m/s",
+      "event_ids": []
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Sunnuntai 27.12.",
+      "weather_line": "Heikkoa tihkua · 6° / 3° · sade 60 % · tuuli 7.4 m/s",
+      "event_ids": []
+    }
+  ],
+  "spanning_ids": [],
+  "calibration_ids": [],
+  "interest_ids": [],
+  "preferences": {
+    "free_only": false,
+    "interested_topics": [
+      "musiikki",
+      "konsertti",
+      "keikka",
+      "teatteri",
+      "tanssi",
+      "näytelmä",
+      "esitys",
+      "elokuva",
+      "ruoka",
+      "markkinat",
+      "festivaali"
+    ]
+  },
+  "worker_url": "https://helsingin-viikko.rasinen-viikko.workers.dev"
+}
